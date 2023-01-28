@@ -5,7 +5,7 @@ List of all available Challenge Job Types with objective names they accept.
 * `ITEM_CONSUME` - Player have to consume certain item. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 * `ITEM_CRAFT` - Player have to craft certain item. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 * `ITEM_COOK` - Player have to cook/smelt certain item in furnace. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
-* `ITEM_ENCHANT` - Player have to enchant item with certain enchants. [https://www.digminecraft.com/lists/enchantment_list_pc.php]([Enchantment ID])
+* `ITEM_ENCHANT` - Player have to enchant item with certain enchants. [[Enchantment ID]](https://www.digminecraft.com/lists/enchantment_list_pc.php)
 * `ITEM_DISENCHANT` - Player have to disenchant certain item using grindstone. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 * `ITEM_TRADE` - Player have to trade certain item with villagers. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 * `ITEM_FISH` - Player have to fish certain item. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
