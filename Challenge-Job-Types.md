@@ -1,5 +1,7 @@
 List of all available Challenge Job Types with objective names they accept.
 
+You can disable any of them in the `config.yml`. This will completely prevent generation of challenges with that type without deleting template/generator configs.
+
 * `BLOCK_BREAK` - Player have to break certain blocks. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 * `BLOCK_PLACE` - Player have to place certain blocks. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 * `ITEM_CONSUME` - Player have to consume certain item. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
