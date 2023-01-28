@@ -1,4 +1,4 @@
 Placeholders to use with [PlaceholderAPI](https://www.spigotmc.org/resources/6245/) plugin:
 * `%excellentchallenges_progress_[type]%` - Displays current progress (in percent) for certain [Challenge Type](https://github.com/nulli0n/ExcellentChallenges-spigot/wiki/Challenge-Generation#challenge-types).
-* `%excellentchallenges_completed_[type]%` - Displays amount of completed challenges for specified Challenge Type or [Challenge Job Type](https://github.com/nulli0n/ExcellentChallenges-spigot/wiki/Challenge-Job-Types).
+* `%excellentchallenges_completed_[type]%` - Displays amount of completed challenges for specified [Challenge Type](https://github.com/nulli0n/ExcellentChallenges-spigot/wiki/Challenge-Generation#challenge-types) or [Challenge Job Type](https://github.com/nulli0n/ExcellentChallenges-spigot/wiki/Challenge-Job-Types).
 * `%excellentchallenges_reroll_tokens_[type]%` - Displays amount of Reroll Tokens for specified [Challenge Type](https://github.com/nulli0n/ExcellentChallenges-spigot/wiki/Challenge-Generation#challenge-types).
