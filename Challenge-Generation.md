@@ -1,10 +1,10 @@
-# Generators
+# 🧰 Generators
 **Generators** are special configuration files, that contains information for challenge generation, such as **Objectives**, **Conditions** and **Rewards*.
 
 They are located in `/generators/` plugin sub-folder. You can create custom folders there to organize your generators.  
 **Note:** All generators must have unique names even if they are in different folders!
 
-# Difficulties
+# 🪜 Difficulties
 Difficulties are very useful tool to dynamically scale the challenges: increase amount of objectives, conditions and rewards.
 
 First of all, they have a level range for challenges. Levels does nothing itself, but they're also pretty useful for scaling.
@@ -17,7 +17,7 @@ In generator config, you can specify which modifier should be used, and the acti
 
 Feel free to create your own difficulties!
 
-# Categories
+# 📚 Categories
 Challenge categories are useful when you want to split challenges with different generators, difficulties, or even player ranks!
 
 Each category has:
@@ -29,7 +29,7 @@ Each category has:
 
 By default, there are 3 categories: `Daily`, `Weekly` and `Monthly`. Feel free to create your own!
 
-# Generation Process
+# ⛓ Generation Process
 Here are the steps of challenge generation for each category:
 * `Step #1`: Picks amount of challenges to be generated depends on player rank.
 * `Step #2`: Picks challenge difficulty depends on their chances.
