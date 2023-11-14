@@ -1,8 +1,15 @@
 # 🧰 Generators
-**Generators** are special configuration files, that contains information for challenge generation, such as **Objectives**, **Conditions** and **Rewards*.
+Generators are the main configuration files used for challenge generation.
 
-They are located in `/generators/` plugin sub-folder. You can create custom folders there to organize your generators.  
-**Note:** All generators must have unique names even if they are in different folders!
+Each generator must use certain [Challenge Type](https://github.com/nulli0n/ExcellentChallenges-spigot/wiki/Challenge-Action-Types) to determine which objectives it can (should) generate.
+
+They have only 3 sections inside: **Objectives**, **Conditions** and **Rewards**.
+
+All sections are pretty similar. Each section can have multiple lists of "items" depends on challenge difficulty. "Items" are just plain text identifiers of objectives, rewards and conditions. 
+
+Each list also has a "weight" and "amount" settings. Weight determines the chance for this list to be selected, and amount determines amount of items to be selected on generation with possible difficulty modifier. So, for "easy" challenges it can be 0 conditions, while for "hard" ones 1 or 2, etc.
+
+You can create custom folders to organize your generators, but all generators must have **unique names** even if they are in different folders!
 
 # 🪜 Difficulties
 Difficulties are very useful tool to dynamically scale the challenges: increase amount of objectives, conditions and rewards.
