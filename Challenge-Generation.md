@@ -1,37 +1,38 @@
 # Generators
-**Generators** are special configuration files, that contains information used when a new challenge is generated, such as **objectives**, **conditions**, **rewards**, etc.
+**Generators** are special configuration files, that contains information for challenge generation, such as **Objectives**, **Conditions** and **Rewards*.
 
-They are located at the `/generators/` plugin sub-folder. You can create custom folders there to organize your generators.  
-**Note:** While you can have multiple folders, **each** generator config file must be **unique**!
+They are located in `/generators/` plugin sub-folder. You can create custom folders there to organize your generators.  
+**Note:** All generators must have unique names even if they are in different folders!
 
-To create a new generator, simply do copy of the existing one, rename it and modify it's settings.
+# Difficulties
+Difficulties are very useful tool to dynamically scale the challenges: increase amount of objectives, conditions and rewards.
 
-# Templates
-**Templates** are configuration files, that contains information about the [Challenge Job Type](https://github.com/nulli0n/ExcellentChallenges-spigot/wiki/Challenge-Job-Types) and which generators should be used for a new challenge.
+First of all, they have a level range for challenges. Levels does nothing itself, but they're also pretty useful for scaling.
 
-You may ask: **Why not just specify that in Generator configs?**. To reduce duplicated configuration. You can use the same generators in different templates, that will have different [Challenge Job Type](https://github.com/nulli0n/ExcellentChallenges-spigot/wiki/Challenge-Job-Types), but the same list of possible objectives _(Example: Item Cook <-> Item Consume challenges)_. Without a template, you would have to create two generator configs with a difference in only one setting.
+Each difficulty has a list of modifiers (feel free to create your own) with unique `ID` and 2 values: `Base` and `Per_Level`. These modifiers can be used to adjust amount of objectives, conditions and rewards in each challenge generator. 
 
-They are located at the `/templates/` plugin-sub-folder. You can create custom folders there to organize your templates.
-**Note:** While you can have multiple folders, **each** template config file must be **unique**!
+Final modifier value created with formula: `<base> + <per_level> * <level>`, Where `<level>` is challenge level generated from level range.
 
-To create a new template, simply do copy of the existing one, rename it and modify it's settings.
+In generator config, you can specify which modifier should be used, and the action for the value of that modifier. For example, by default there is `objective_amount` modifier set for `Objectives -> Amount` generator section with the `ADD` action. Then, when generator selects amount of objectives, it will add **Final Modifier Value** to that value.
 
-# Challenge Types
-By default, there are 3 challenge types: `Daily`, `Weekly` and `Monthly`. You can see them in the `config.yml` under `Challenges.Types` section.
+Feel free to create your own difficulties!
 
-Each challenge type has:
-* **Refresh Time**: Lifetime of the generated challenges. When it's expired, challenges are replaced with a fresh ones.
-* **Levels Range**: This will have priority over the generator levels setting. So you can split your challenges difficulty over all challenge types without creating duplicated generator configs for each level range.
-* **Amount Per Rank**: Amount of challenges to be generated depends on the player rank (permission group).
-* **List of Templates**: A list of challenge templates (see above) that will be used by that challenge type to generate new challenges. And this list may even be different per player rank!
+# Categories
+Challenge categories are useful when you want to split challenges with different generators, difficulties, or even player ranks!
 
-To create a new challenge type, simply do copy existing one and modify it's settings.
+Each category has:
+* **Refresh Time**: Lifetime of generated challenges. When it's expired, all challenges are replaced with a fresh ones.
+* **Difficulty List**: List with difficulties applicable to this category with chances to be picked in generation.
+* **Amount Per Rank**: Amount of challenges to be generated depends on player rank (permission group).
+* **Excluded Generators**: A list of generators to be excluded from generation for this category.
+* **Completion Rewards**: A list of rewards given when all challenges in this category completed.
 
-# So, How Does It Work?
-* `Step #1`: Picks amount of challenges to be generated for the challenge type depends on player rank.
-* `Step #2`: Iterates over all templates of that challenge type and grabs all generator configs from each.
-* `Step #3`: Randomly selects one of the templates.
-* `Step #4`: Randomly selects a generator from that template.
-* `Step #5`: If generators set to be unqiue and that one was already used, returns to `Step #3`.
-* `Step #6`: Creates a new challenge from the selected generator config.
-* `Step #7`: Returns to `Step #2` if amount of generated challenges is less than picked amount.
+By default, there are 3 categories: `Daily`, `Weekly` and `Monthly`. Feel free to create your own!
+
+# Generation Process
+Here are the steps of challenge generation for each category:
+* `Step #1`: Picks amount of challenges to be generated depends on player rank.
+* `Step #2`: Picks challenge difficulty depends on their chances.
+* `Step #3`: Get all possible challenge generators and remove ones that are excluded by category settings.
+* `Step #4`: Randomly selects a generator.
+* `Step #5`: Creates a new challenge.
