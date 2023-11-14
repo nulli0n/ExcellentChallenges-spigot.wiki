@@ -1,16 +1,15 @@
 There are a bunch of placeholders related to certain plugin objects, which you can use in configs and messages.
 
 **Challenge Placeholders**:
-* `%challenge_name%` - Challenge name.
-* `%challenge_description%` - Challenge description.
-* `%challenge_job_type%` - [Challenge Job Type](https://github.com/nulli0n/ExcellentChallenges-spigot/wiki/Challenge-Job-Types).
+* `%challenge_difficulty%` - Challenge difficulty.
+* `%challenge_type%` - [Challenge Type](https://github.com/nulli0n/ExcellentChallenges-spigot/wiki/Challenge-Job-Types).
 * `%challenge_level%` - Challenge level.
 * `%challenge_level_roman%` - Challenge level (in roman numbers).
 * `%challenge_refresh_time%` - Time until challenge regenerated.
 * `%challenge_progress_percent%` - Current challenge progress (in percent).
 
-**Template Placeholders**:
-* `%template_name%` - Template display name.
+**Category Placeholders**:
+* `%category_name%` - Category name.
 
 **Objective Placeholders**:
 * `%objective_name%` - Objective name.
@@ -21,3 +20,7 @@ There are a bunch of placeholders related to certain plugin objects, which you c
 **Reward Placeholders**:
 * `%reward_id%` - Reward unique identifier.
 * `%reward_name%` - Reward display name.
+
+**Condition Placeholders**:
+* `%condition_id%` - Condition unique identifier.
+* `%condition_description%` - Condition description.
