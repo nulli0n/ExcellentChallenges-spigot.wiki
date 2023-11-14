@@ -15,6 +15,7 @@
 <h2>📚 Other</h2>
 <ul>
 <li>🏆 <a href="https://github.com/nulli0n/ExcellentChallenges-spigot/wiki/Challenge-Action-Types">Challenge Types</a></li>
+<li>🪝 <a href="https://github.com/nulli0n/ExcellentChallenges-spigot/wiki/Challenge-Conditions">Challenge Conditions</a></li>
 <li>🖥 <a href="https://github.com/nulli0n/ExcellentChallenges-spigot/wiki/Challenge-Generation">Generation</a></li>
 <li>🎡 <a href="https://github.com/nulli0n/ExcellentChallenges-spigot/wiki/Reroll-Tokens">Reroll Tokens</a></li>
 <li>📗 <a href="https://github.com/nulli0n/ExcellentChallenges-spigot/wiki/Internal-Placeholders">Internal Placeholders</a></li>
