@@ -4,7 +4,7 @@ You can disable any of them in the `config.yml`. This will completely prevent ge
 
 * `block_break` - Player have to break certain blocks. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 * `block_place` - Player have to place certain blocks. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
-* `block_fertilize` - Player have to place certain plants. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
+* `block_fertilize` - Player have to fertilize certain plants using bone meal. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 * `consume_item` - Player have to consume certain item. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 * `craft_item` - Player have to craft certain item. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
 * `smelt_item` - Player have to cook/smelt certain item in furnace. [[Material]](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)
