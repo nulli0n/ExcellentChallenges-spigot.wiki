@@ -15,7 +15,7 @@ To run ExcellentChallenges, you must have at least **Java 17** installed. For su
 
 Server Version | Compatibility | Info
 -- | -- | --
-1.20.2 | 🟢 Best | Native. Will produce best results.
+1.20.X | 🟢 Best | Native. Will produce best results.
 1.19.4 | 🟢 Good | -
 1.18.2 | 🟡 Decent | Some features may be unavailable.
 
