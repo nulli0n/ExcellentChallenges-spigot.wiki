@@ -28,7 +28,7 @@ Server Version | Compatibility | Info
 </blockquote>
 
 # 🔗 Hard Dependencies
-You must install the [NexEngine](https://github.com/nulli0n/NexEngine-spigot/releases) plugin to run ExcellentChallenges. The plugin will not start without it.
+You must install the [nightcore](https://github.com/nulli0n/nightcore-spigot/releases) plugin to run ExcellentChallenges. The plugin will not start without it.
 
 <blockquote>
 <b>Note:</b> Always install the <b>latest</b> release of engine plugin when it says in plugin updates, even if you already have it installed with the same version.
