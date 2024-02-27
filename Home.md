@@ -1,7 +1,7 @@
 <div align="center">
     <h1>Welcome to the ExcellentChallenges wiki!</h1>
 <p>
-Before starting, make sure to check out the <a href="https://github.com/nulli0n/NexEngine-spigot/wiki">Engine Wiki</a>. It will really help you when working with configs.
+Before starting, make sure to check out the <a href="https://github.com/nulli0n/nightcore-spigot/wiki">nightcore Wiki</a>. It will really help you when working with configs.
 </p>
 
 <p>
